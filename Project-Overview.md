@@ -5,10 +5,39 @@ For my final project I will use a Raspberry Pi to create a force measurement dev
 I plan to use Yocto for this project, mainly because this is likely the build system that will be used at my work.
 
 # Hardware Platform
-This project will be implemented on a Raspberry Pi 4 Model B. I own this RP4 so I will not need to borrow it from the department. This project will also require two additional pieces of hardware:
+This project will be implemented on a Raspberry Pi 4 Model B. I own this RP4 so I will not need to borrow it from the department. This project will also require three additional pieces of hardware:
 1. Tension/compression sensor, found [here](https://www.amazon.com/dp/B01F6IOWB8/?coliid=I1YESQTV2XMAF4&colid=237HDOCXTV3NE&ref_=list_c_wl_lv_ov_lig_dp_it&th=1). It outputs an analog signal in a standardized format.
 2. A [sparkfun breakout board ](https://www.amazon.com/dp/B01K7Z02IW/?coliid=I2X79SF8LP35QG&colid=237HDOCXTV3NE&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it) that is essentially an ADC made specifically for this type of load cell sensor. It outputs serial data but in an atypical format. The RP4 will have to handle this data acquisition and processing.
+3. A smartphone with bluetooth and ability to connect to a hosting app.
 
+# Open Source Projects Used
+This project will not rely on any other open source projects.
+
+# Previously Discussed Content
+This project will include:
+* Aspects of aesdsocket which will allow for debugging serial output of the RP4 while connected to my host machine
+* Timing and sleeping
+* Using shared resources with tools such as mutexes
+* Designing re-entrant handlers
+* If time allows, designing a device driver in kernel space
+
+# New Content
+New aspects include:
+* Writing C on the RP4 to read from and write to GPIO
+* Potentially implementing a (sort of) spi driver on the RP4, although given the atypical serial data coming from the sparkfun ADC, it may make more sense to bit bang.
+* Data transfer from the RP4 over bluetooth
+* Smartphone handling of bluetooth data
+
+# Shared material
+This project shares some aspects with my Principles of Embedded Systems course final project. For that project, I am also using the force sensor but interfacing to it via a very basic microcontroller dev board (FRDM-KL25Z), where the data will simply be output to a serial interface. That project requires bare metal programming in C for data acquisition which will be different from this project. These two project will not share code, only the logic used to acquire and handle the serial output.
+
+# Source Code Organization
+Since I am working on this project alone, everything will be contained in this git repository.
+
+# Group Overview
+Working solo!
+
+# Schedule Page
 
 
 
