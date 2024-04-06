@@ -1,6 +1,6 @@
 # Overview
 For my final project I will use a Raspberry Pi to create a force measurement device that can be used as a rock climbing training tool, akin to a commercial product that exists by Tindeq called the [Progressor](https://tindeq.com/product/progressor/). The idea is to create a tension force sensor that attaches to a fixed point on one side, while the other side attaches to a [wooden climbing hold block](https://tensionclimbing.com/product/the-block-2/) (commonly used for training finger muscles and ligaments). The user pulls on the training block with as much force as possible for a fixed amount of time and repeats the process. The force sensor outputs serial data to the linux device, which will process the data and output the force reading to a smartphone display via bluetooth. If I have enough time, it would also be cool to make a kernel driver for the device (rather than just a userspace app).
-
+![System diagram](https://github.com/cu-ecen-aeld/final-project-rojasx/blob/master/tension_sensor_diagram.pdf)
 # Target Build System
 I plan to use Yocto for this project, mainly because this is likely the build system that will be used at my work.
 
