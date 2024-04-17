@@ -38,7 +38,7 @@ Since I am working on this project alone, everything will be contained in this g
 Working solo!
 
 # Schedule Page
-Link to the [Schedule Page](https://github.com/cu-ecen-aeld/final-project-rojasx/wiki/Schedule)
+Link to the [Schedule Page](https://github.com/users/rojasx/projects/2)
 
 
 
