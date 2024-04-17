@@ -32,7 +32,7 @@ New aspects include:
 This project shares some aspects with my Principles of Embedded Systems course final project. For that project, I am also using the force sensor but interfacing to it via a very basic microcontroller dev board (FRDM-KL25Z), where the data will simply be output to a serial interface. That project requires bare metal programming in C for data acquisition which will be different from this project. These two project will not share code, only the logic used to acquire and handle the serial output.
 
 # Source Code Organization
-Since I am working on this project alone, everything will be contained in this git repository.
+This link connects to the source code of the [Force App](https://github.com/rojasx/final-project-assignment-forceapp)
 
 # Group Overview
 Working solo!
