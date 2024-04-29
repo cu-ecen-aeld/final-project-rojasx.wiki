@@ -9,12 +9,12 @@ This video demonstrates:
 - Overview of how the system works
 
 # Challenges
+- Bluetooth streamlining
 - Understanding the Yocto workflow
     - Architecture
     - Syntax
     - Versions
     - Debugging
-- Bluetooth streamlining
 
 # Lessons Learned
 - When using a new tool, critical to understand the workflow and architecture
