@@ -40,8 +40,12 @@ Working solo!
 # Schedule Page
 Link to the [Schedule Page](https://github.com/users/rojasx/projects/2)
 
-
-
+# Future Work
+This project was mostly a success. Below are the areas that could be improved upon:
+- GPIO control for sensor reading (bit bang) was implemented with python instead of C due to the time constraints. Future work could implement in C.
+- Bluetooth connection improvement: ideally, the user pulls the device out of the box, powers it up and their device (laptop or smart phone) can immediately pair via bluetooth. Currently with RPi, this is much more difficult than it sounds. However, once the devices are paired, the pi can be turned off and will operate as desired from that point on. The two pairing issues are:
+    - in order for pairing to take place, the user has to log in with the raspberry pi and toggle 'discoverable' mode in bluetoothctl (even though my startup script already successfully sets it into discoverable mode!!!). Circumnavigating these shenanigans is possible but very difficult and requires even more bluetooth related tools (primarily dbus). A significant amount of time was already spent on this particular aspect of the project so cleaning up this bluetooth interaction is left to 'future work'.
+- A pretty app on a smartphone to put it all together. There was certainly no time for such things in this semester.
 
 
 
