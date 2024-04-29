@@ -40,6 +40,9 @@ Working solo!
 # Schedule Page
 Link to the [Schedule Page](https://github.com/users/rojasx/projects/2)
 
+# Video Page
+Link to the [Video Outline](https://github.com/cu-ecen-aeld/final-project-rojasx/wiki/Xavier's-Final-Project-Video)
+
 # Future Work
 This project was mostly a success. Below are the areas that could be improved upon:
 - GPIO control for sensor reading (bit bang) was implemented with python instead of C due to the time constraints. Future work could implement in C.
