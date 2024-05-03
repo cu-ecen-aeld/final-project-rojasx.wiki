@@ -1,6 +1,8 @@
 # Overview
 This page provide's an overview of Xavier's AESD Final Project.
 
+The video can be found at this [google drive](https://drive.google.com/file/d/1LlQM0G9JE8HT-TqzA4cQyOZpVA6593N8/view?usp=sharing) link.
+
 # Video Outline
 This video demonstrates:
 - The sensor+Raspberry Pi 4 setup
